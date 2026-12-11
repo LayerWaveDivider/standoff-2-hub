@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Standoff2Hub": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "yp4d-5c01"
+}
